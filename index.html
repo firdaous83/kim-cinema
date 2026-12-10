@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil · KIM cinema</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/home.js"></script>
+</head>
+<body class="page-home">
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">K</span><span>KIM cinema</span></a>
+      <nav aria-label="Navigation principale">
+        <a href="index.html" aria-current="page">Accueil</a>
+        <a href="search.html">Rechercher</a>
+        <a href="favorites.html">Mes favoris</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="finder finder-home" aria-labelledby="finder-title">
+      <h1 id="finder-title">Le cinéma <em>en grand.</em></h1>
+      <p class="finder-tagline">Bienvenue chez KIM cinema. Prends le pop-corn, je m’occupe des idées. <span aria-hidden="true">🍿</span></p>
+      <form role="search" id="search-form">
+        <label class="visually-hidden" for="query">Titre original</label>
+        <div class="search-field">
+          <input id="query" type="search" placeholder="Ex. Miraculous" autocomplete="off" aria-describedby="search-hint">
+          <button type="submit">Rechercher</button>
+        </div>
+      </form>
+      <p class="search-hint" id="search-hint">Saisis le titre original.</p>
+    </section>
+    <section class="search-history" id="search-history" aria-labelledby="history-title" hidden>
+      <div class="history-header">
+        <h2 id="history-title">Recherches récentes</h2>
+        <button id="history-clear" type="button">Effacer l’historique</button>
+      </div>
+      <ul id="history-list"></ul>
+    </section>
+    <p id="history-status" class="visually-hidden" role="status"></p>
+    <section class="catalog" id="search-catalog" aria-label="Résultats de recherche" hidden>
+      <p id="search-status" role="status"></p>
+      <div id="search-results" class="grid"></div>
+      <div class="pagination"><button id="search-more" type="button" hidden>Charger plus de résultats</button></div>
+    </section>
+    <section class="catalog" id="home-catalog" aria-labelledby="catalog-title">
+      <div class="catalog-heading">
+        <h2 id="catalog-title">Films à découvrir</h2>
+      </div>
+      <div class="catalog-layout">
+        <aside class="category-panel" aria-labelledby="category-title">
+          <h3 id="category-title">Catégories</h3>
+          <div class="category-options" id="categories" role="group" aria-labelledby="category-title">
+            <button type="button" data-category="all" aria-pressed="true">Tous les films</button>
+            <button type="button" data-category="romance" aria-pressed="false">Romance</button>
+            <button type="button" data-category="comedy" aria-pressed="false">Comédie</button>
+            <button type="button" data-category="horror" aria-pressed="false">Horreur</button>
+            <button type="button" data-category="animation" aria-pressed="false">Animation</button>
+          </div>
+        </aside>
+        <div class="catalog-films">
+          <p id="status" role="status"></p>
+          <section aria-labelledby="film-shelf-title">
+            <h3 id="film-shelf-title" class="shelf-title" hidden>Films</h3>
+            <div id="results" class="grid"></div>
+          </section>
+          <section id="series-shelf" class="series-shelf" aria-labelledby="series-shelf-title" hidden>
+            <h3 id="series-shelf-title" class="shelf-title">Séries</h3>
+            <div id="series-results" class="grid"></div>
+          </section>
+          <div class="pagination"><button id="more" type="button" hidden>Charger plus de films</button></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <details id="settings">
+      <summary>Configurer la clé OMDb</summary>
+      <form id="key-form">
+        <label for="api-key">Clé API OMDb</label>
+        <input id="api-key" type="password" required autocomplete="off">
+        <button>Enregistrer dans ce navigateur</button>
+      </form>
+    </details>
+    <p>Données et affiches fournies par OMDb.</p>
+  </footer>
+</body>
+</html>

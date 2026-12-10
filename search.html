@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rechercher · KIM cinema</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/search.js"></script>
+</head>
+<body class="page-search">
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">K</span><span>KIM cinema</span></a>
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="search.html" aria-current="page">Rechercher</a>
+        <a href="favorites.html">Mes favoris</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="finder" aria-labelledby="finder-title">
+      <h1 id="finder-title">Rechercher un film</h1>
+      <form role="search" id="search-form">
+        <label class="visually-hidden" for="query">Titre original</label>
+        <div class="search-field">
+          <input id="query" type="search" placeholder="Ex. Miraculous" autocomplete="off" aria-describedby="search-hint">
+          <button type="submit">Rechercher</button>
+        </div>
+      </form>
+      <p class="search-hint" id="search-hint">Saisis le titre original.</p>
+    </section>
+    <section class="search-history" id="search-history" aria-labelledby="history-title" hidden>
+      <div class="history-header">
+        <h2 id="history-title">Recherches récentes</h2>
+        <button id="history-clear" type="button">Effacer l’historique</button>
+      </div>
+      <ul id="history-list"></ul>
+    </section>
+    <p id="history-status" class="visually-hidden" role="status"></p>
+    <section class="catalog" id="search-catalog" aria-label="Résultats de recherche">
+      <p id="search-status" role="status"></p>
+      <div id="search-results" class="grid"></div>
+      <div class="pagination"><button id="search-more" type="button" hidden>Charger plus de résultats</button></div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <details id="settings">
+      <summary>Configurer la clé OMDb</summary>
+      <form id="key-form">
+        <label for="api-key">Clé API OMDb</label>
+        <input id="api-key" type="password" required autocomplete="off">
+        <button>Enregistrer dans ce navigateur</button>
+      </form>
+    </details>
+    <p>Données et affiches fournies par OMDb.</p>
+  </footer>
+</body>
+</html>

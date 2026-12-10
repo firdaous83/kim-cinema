@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fiche du film · KIM cinema</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/movie.js"></script>
+</head>
+<body class="page-movie">
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">K</span><span>KIM cinema</span></a>
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="search.html">Rechercher</a>
+        <a href="favorites.html">Mes favoris</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+
+<a class="back" href="search.html">Rechercher un autre film</a>
+<h1 id="movie-title">Fiche du film</h1>
+<p id="status" role="status"></p>
+<div id="details"></div>
+
+  </main>
+  <footer class="wrap">
+    <details id="settings">
+      <summary>Configurer la clé OMDb</summary>
+      <form id="key-form">
+        <label for="api-key">Clé API OMDb</label>
+        <input id="api-key" type="password" required autocomplete="off">
+        <button>Enregistrer dans ce navigateur</button>
+      </form>
+    </details>
+    <p>Données et affiches fournies par OMDb.</p>
+  </footer>
+</body>
+</html>
